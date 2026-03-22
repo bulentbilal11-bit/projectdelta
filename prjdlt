@@ -1,0 +1,10 @@
+-- GitHub üzerinden scripti çek ve çalıştır
+local success, result = pcall(function()
+    return loadstring(game:HttpGet("https://raw.githubusercontent.com/omerkasd/NyxPJD/refs/heads/main/NyxPJDFreeObfusacator.lua"))()
+end)
+
+if success then
+    print("Script başarıyla yüklendi!")
+else
+    warn("Script yüklenirken bir hata oluştu: " .. tostring(result))
+end
